@@ -1,16 +1,14 @@
-## Hi there 👋
+### Olá, eu sou o Guirruta! 👋
 
-<!--
-**Eng-Guirruta/Eng-Guirruta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Programação e Sistemas de Informação em **Maputo, Moçambique** 🇲🇿. Estou a construir uma base sólida em lógica de programação e desenvolvimento de software, e procuro uma oportunidade de **estágio** para ganhar experiência prática em equipa.
 
-Here are some ideas to get you started:
+### O que estou a estudar e praticar:
+- **JavaScript** (lógica, funções, manipulação de dados)
+- **HTML & CSS** (estruturação e estilização web)
+- **Git & GitHub** (controlo de versões)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias:
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Git](https://shields.io)
